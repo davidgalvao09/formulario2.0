@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080808;
+    font-family: Arial, sans-serif;
+    padding: 30px 15px;
+}
+
+.container {
+    background-color: #181818;
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 15px #000;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    margin-bottom: 15px;
+}
+
+.logo img {
+    width: 190px;
+    height: auto;
+    object-fit: contain;
+}
+
+header h1 {
+    color: #f5c400;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+h3 {
+    color: #f5c400;
+    border-bottom: 1px solid #555;
+    padding-bottom: 10px;
+    margin: 25px 0 18px;
+}
+
+.campo {
+    margin-bottom: 18px;
+}
+
+.campo label {
+    display: block;
+    color: #eee;
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #292929;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    outline: none;
+    border-color: #f5c400;
+}
+
+.campo input::placeholder,
+.campo textarea::placeholder {
+    color: #999;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.linha {
+    display: flex;
+    gap: 15px;
+}
+
+.linha .campo {
+    flex: 1;
+    min-width: 0;
+}
+
+.termos {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 20px 0;
+    color: #eee;
+    font-size: 13px;
+}
+
+.termos input {
+    accent-color: #f5c400;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #f5c400;
+    color: #111;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #d6ad00;
+}
+
+#mensagem {
+    color: #f5c400;
+    text-align: center;
+    margin-top: 20px;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    color: #888;
+    font-size: 12px;
+    margin-top: 30px;
+}
+
+@media (max-width: 500px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    .linha {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+}
